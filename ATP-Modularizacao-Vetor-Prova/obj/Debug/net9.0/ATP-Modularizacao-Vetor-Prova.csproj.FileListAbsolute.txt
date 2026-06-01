@@ -1,0 +1,14 @@
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\bin\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.exe
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\bin\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.deps.json
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\bin\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.runtimeconfig.json
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\bin\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.dll
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\bin\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.pdb
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.AssemblyInfoInputs.cache
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.AssemblyInfo.cs
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.csproj.CoreCompileInputs.cache
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.dll
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\refint\ATP-Modularizacao-Vetor-Prova.dll
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.pdb
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ATP-Modularizacao-Vetor-Prova.genruntimeconfig.cache
+C:\Users\1442428\Downloads\ATP-Modularizacao-Vetor-Prova\obj\Debug\net9.0\ref\ATP-Modularizacao-Vetor-Prova.dll
